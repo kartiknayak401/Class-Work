@@ -1,0 +1,233 @@
+<!-- <!DOCTYPE html>
+<html>
+<body>
+<script>
+    alert("Sum Two Values");
+
+    let a = parseInt(prompt("Enter value of a"));
+    let b = parseInt(prompt("Enter value of b"));
+
+    let c = a + b;
+
+    document.write("Sum = " + c);
+
+    let d = confirm("Output is correct?");
+    alert(d);
+</script>
+</body>
+</html> 
+
+
+<!DOCTYPE html>
+<html lang="en">
+<body>
+    <script>
+        alert("Even Odd Checker");
+
+        let num = prompt("Enter a number");
+
+        document.write("Data Type: " + typeof(num) + "<br>");
+
+        num = parseInt(num);
+
+        if (num % 2 == 0) {
+            document.write(num + " is Even<br>");
+        } else {
+            document.write(num + " is Odd<br>");
+        }
+
+        let result = confirm("Is the output correct?");
+        document.write("Confirm Result: " + result);
+    </script>
+</body>
+</html>  
+
+
+
+
+<!DOCTYPE html>
+<html>
+<body>
+<script>
+    alert("Subtraction Program");
+
+    let a = prompt("Enter first number");
+    let b = prompt("Enter second number");
+
+    let result = parseInt(a) - parseInt(b);
+
+    document.write("Result = " + result);
+
+    let check = confirm("Is output correct?");
+    document.write("<br>" + check);
+</script>
+</body>
+</html> 
+
+
+
+<!DOCTYPE html>
+<html>
+<body>
+<script>
+    alert("Find Greater Number");
+
+    let a = parseInt(prompt("Enter first number"));
+    let b = parseInt(prompt("Enter second number"));
+
+    if (a > b) {
+        document.write(a + " is Greater");
+    } else if (b > a) {
+        document.write(b + " is Greater");
+    } else {
+        document.write("Both numbers are Equal");
+    }
+
+    let check = confirm("Is output correct?");
+    document.write("<br>" + check);
+</script>
+</body>
+</html> 
+
+
+
+
+<!DOCTYPE html>
+<html>
+<body>
+
+<button onclick="addNumbers()">Add Numbers</button>
+
+<script>
+function addNumbers() {
+    let a = parseInt(prompt("Enter first number"));
+    let b = parseInt(prompt("Enter second number"));
+
+    let sum = a + b;
+
+    document.write("Sum = " + sum);
+}
+</script>
+
+</body>
+</html> 
+
+<!DOCTYPE html>
+<html>
+<body>
+
+<h3>Addition Program</h3>
+
+First Number:
+<input type="number" id="num1"><br><br>
+
+Second Number:
+<input type="number" id="num2"><br><br>
+
+<button onclick="addNumbers()">Add</button>
+
+<p id="result"></p>
+
+<script>
+function addNumbers() {
+    let a = parseInt(document.getElementById("num1").value);
+    let b = parseInt(document.getElementById("num2").value);
+
+    let sum = a + b;
+
+    document.getElementById("result").innerHTML = "Sum = " + sum;
+}
+</script>
+
+</body>
+</html> 
+
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Simple Calculator</h2>
+
+<input type="number" id="num1" placeholder="First Number">
+<br><br>
+
+<input type="number" id="num2" placeholder="Second Number">
+<br><br>
+
+<button onclick="add()">+</button>
+<button onclick="sub()">-</button>
+<button onclick="mul()">*</button>
+<button onclick="div()">/</button>
+
+<h3 id="result"></h3>
+
+<script>
+
+function add() {
+    let a = parseInt(document.getElementById("num1").value);
+    let b = parseInt(document.getElementById("num2").value);
+
+    document.getElementById("result").innerHTML =
+        "Addition = " + (a + b);
+}
+
+function sub() {
+    let a = parseInt(document.getElementById("num1").value);
+    let b = parseInt(document.getElementById("num2").value);
+
+    document.getElementById("result").innerHTML =
+        "Subtraction = " + (a - b);
+}
+
+function mul() {
+    let a = parseInt(document.getElementById("num1").value);
+    let b = parseInt(document.getElementById("num2").value);
+
+    document.getElementById("result").innerHTML =
+        "Multiplication = " + (a * b);
+}
+
+function div() {
+    let a = parseInt(document.getElementById("num1").value);
+    let b = parseInt(document.getElementById("num2").value);
+
+    document.getElementById("result").innerHTML =
+        "Division = " + (a / b);
+}
+
+</script>
+
+</body>
+</html>
+
+
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Even / Odd Checker</h2>
+
+<input type="number" id="num" placeholder="Enter a number">
+<br><br>
+
+<button onclick="checkEvenOdd()">Check</button>
+
+<h3 id="result"></h3>
+
+<script>
+function checkEvenOdd() {
+    let n = parseInt(document.getElementById("num").value);
+
+    if (n % 2 == 0) {
+        document.getElementById("result").innerHTML = n + " is Even";
+    } else {
+        document.getElementById("result").innerHTML = n + " is Odd";
+    }
+}
+</script>
+
+</body>
+</html> -->
+
+
+

@@ -1,0 +1,103 @@
+<!-- <!DOCTYPE html>
+<html>
+<body>
+
+<button>Click Me</button>
+
+</body>
+</html>  
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>AB Buttons</title>
+  <style>
+    button {
+      padding: 10px 20px;
+      margin: 10px;
+      font-size: 18px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>AB Button Example</h2>
+
+  <button onclick="alert('Button A clicked')">A</button>
+  <button onclick="alert('Button B clicked')">B</button>
+
+</body>
+</html> -->
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Modern A B Buttons</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #74ebd5, #9face6);
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+
+    h2 {
+      color: white;
+      margin-bottom: 20px;
+    }
+
+    .btn {
+      padding: 15px 40px;
+      margin: 10px;
+      font-size: 20px;
+      border: none;
+      border-radius: 50px;
+      cursor: pointer;
+      transition: 0.3s;
+      color: white;
+      font-weight: bold;
+    }
+
+    .btnA {
+      background: #ff4b5c;
+    }
+
+    .btnB {
+      background: #1e90ff;
+    }
+
+    .btn:hover {
+      transform: scale(1.1);
+      opacity: 0.9;
+    }
+
+    #msg {
+      margin-top: 20px;
+      font-size: 22px;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Click A or B</h2>
+
+  <button class="btn btnA" onclick="showMsg('You clicked A')">A</button>
+  <button class="btn btnB" onclick="showMsg('You clicked B')">B</button>
+
+  <div id="msg">No button clicked yet</div>
+
+  <script>
+    function showMsg(text) {
+      document.getElementById("msg").innerText = text;
+    }
+  </script>
+
+</body>
+</html>
+
+
